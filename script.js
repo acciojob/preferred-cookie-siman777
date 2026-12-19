@@ -31,8 +31,8 @@ function saveData(fontsize, fontcolor) {
 
 
 function saveCookie(fontsize, fontcolor) {
-  document.cookie = `fontcolor=${fontcolor}; max-age=31536000; path=/`;
-  document.cookie = `fontsize=${fontsize};  max-age=31536000; path=/`;
+  document.cookie = `fontcolor=${fontcolor}; max-age=31536000; path=/;`;
+  document.cookie = `fontsize=${fontsize};  max-age=31536000; path=/;`;
 }
 
 form.addEventListener("submit", (e) => {
