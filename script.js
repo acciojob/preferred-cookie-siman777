@@ -18,6 +18,8 @@ function start() {
   if (color && size) {
     document.querySelector("#fontsize").value = size;
     document.querySelector("#fontcolor").value = color;
+    body.style.fontSize = `${size}px`;
+    body.style.color = color;
   }
   return;
 }
