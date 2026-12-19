@@ -38,10 +38,9 @@ function saveCookie(fontsize, fontcolor) {
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const size = document.querySelector("#fontsize").value;
-  const color = document.querySelector("#fontcolor").value
+  const color = document.querySelector("#fontcolor").value;
   console.log(color, size);
   saveData(size, color);
-  console.log(document.cookie)
 
 })
 
